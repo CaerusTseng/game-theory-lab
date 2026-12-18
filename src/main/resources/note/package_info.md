@@ -1,6 +1,6 @@
 # 賽局理論 Java 實驗室（Game Theory Lab）
 
-專案使用純 Java（JDK 21，無需 Spring Boot 或外部相依套件）實作與模擬賽局理論中的經典模型。
+本專案使用純 Java（JDK 21，無需 Spring Boot 或外部相依套件）實作與模擬賽局理論中的經典模型。
 
 ---
 
@@ -89,4 +89,13 @@ $$\delta \ge \frac{5 - 3}{5 - 1} = 0.5$$
 
 ---
 
-## 四、`PrisonersDilemmaSimulator
+## 四、`PrisonersDilemmaSimulator` 內建實驗說明
+
+1. **實驗 1：驗證折現因子 $\delta$ 門檻**
+   * 掃描 $\delta = 0.1 \sim 0.9$，驗證在 `GrimTrigger` 對決下，`0.5` 正好是合作與背叛總分的交叉點。
+2. **實驗 2：循環錦標賽（無雜訊 vs. 5% 雜訊）**
+   * 比較 `AlwaysCooperate`、`AlwaysDefect`、`TitForTat`、`GenerousTitForTat`、`GrimTrigger`、`WinStayLoseShift` 的表現，觀察誤會/雜訊如何讓純報復型策略陷入死結。
+3. **實驗 3：演化模擬（Replicator Dynamics）**
+   * 模擬 50 代族群適應度消長，觀察哪些策略能在長期競爭中存活下來。
+
+---
